@@ -1,0 +1,6 @@
+{
+  "name": "NextGen School Management Platform",
+  "description": "Enterprise-grade high-security school management platform with Next.js 14 App Router, Redux Toolkit, strict RBAC navigation, LiveKit WebRTC classrooms, and Iranian national code validation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
